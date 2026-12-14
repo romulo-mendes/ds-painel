@@ -1,0 +1,347 @@
+[
+ {
+  "id": "abrigos_norte",
+  "nome": "Abrigos do norte",
+  "pontos": 947,
+  "caixa": [
+   5167.7,
+   7082.2,
+   5233.7,
+   7199.2
+  ],
+  "alturas": [
+   73.6,
+   86.9
+  ]
+ },
+ {
+  "id": "bunker_mercenarios",
+  "nome": "Bunker abandonado (Leste dos Mercenários)",
+  "pontos": 2189,
+  "caixa": [
+   7664.2,
+   3770.7,
+   7703.2,
+   3836.7
+  ],
+  "alturas": [
+   67.7,
+   88
+  ]
+ },
+ {
+  "id": "bunker_ecologistas_leste",
+  "nome": "Bunker da base nova dos Ecologistas",
+  "pontos": 608,
+  "caixa": [
+   5485.2,
+   6009,
+   5513.2,
+   6039
+  ],
+  "alturas": [
+   79.9,
+   83.9
+  ]
+ },
+ {
+  "id": "bunker_cientistas_yantar",
+  "nome": "Bunker dos Cientistas (Yantar)",
+  "pontos": 616,
+  "caixa": [
+   1461.2,
+   4879.6,
+   1483.2,
+   4899.6
+  ],
+  "alturas": [
+   66,
+   69.3
+  ]
+ },
+ {
+  "id": "complexo_cordao",
+  "nome": "Complexo Subterrâneo do Cordão",
+  "pontos": 6952,
+  "caixa": [
+   3357.8,
+   876.1,
+   3455.8,
+   979.1
+  ],
+  "alturas": [
+   29.8,
+   60.7
+  ]
+ },
+ {
+  "id": "deposito_lixao",
+  "nome": "Depósito Subterrâneo do Lixão",
+  "pontos": 8258,
+  "caixa": [
+   3571.2,
+   2602.3,
+   3686.2,
+   2773.3
+  ],
+  "alturas": [
+   60.1,
+   78.1
+  ]
+ },
+ {
+  "id": "lab_x16",
+  "nome": "Laboratório X-16",
+  "pontos": 8676,
+  "caixa": [
+   9468.7,
+   1680.5,
+   9741.7,
+   1867.5
+  ],
+  "alturas": [
+   256.5,
+   322.7
+  ]
+ },
+ {
+  "id": "lab_x18",
+  "nome": "Laboratório X-18",
+  "pontos": 6646,
+  "caixa": [
+   8305.4,
+   1789.4,
+   8398.4,
+   1901.4
+  ],
+  "alturas": [
+   93.3,
+   126
+  ]
+ },
+ {
+  "id": "mina_controle",
+  "nome": "Mina do Vale Escuro",
+  "pontos": 49385,
+  "caixa": [
+   5020,
+   1270,
+   5290,
+   1680
+  ],
+  "alturas": [
+   64.2,
+   116.4
+  ]
+ },
+ {
+  "id": "passagem_subterranea",
+  "nome": "Passagem subterrânea do Cordão",
+  "pontos": 499,
+  "caixa": [
+   3639.7,
+   1328.6,
+   3658.7,
+   1387.6
+  ],
+  "alturas": [
+   49.2,
+   54
+  ]
+ },
+ {
+  "id": "tunel_vale_escuro",
+  "nome": "Prédio do túnel do Vale Escuro",
+  "pontos": 1430,
+  "caixa": [
+   4849.2,
+   2851.1,
+   4878.2,
+   2979.1
+  ],
+  "alturas": [
+   63.2,
+   77.7
+  ]
+ },
+ {
+  "id": "agroprom_saida",
+  "nome": "Saída do subterrâneo do Agroprom",
+  "pontos": 201,
+  "caixa": [
+   2277.8,
+   2317.3,
+   2322.8,
+   2364.3
+  ],
+  "alturas": [
+   68.5,
+   81.4
+  ]
+ },
+ {
+  "id": "agroprom_subterraneo",
+  "nome": "Subterrâneo do Agroprom",
+  "pontos": 6032,
+  "caixa": [
+   8174.1,
+   266.3,
+   8264.1,
+   460.3
+  ],
+  "alturas": [
+   100,
+   126.9
+  ]
+ },
+ {
+  "id": "tuneis_rostok",
+  "nome": "Túneis do Território Selvagem (Rostok)",
+  "pontos": 3685,
+  "caixa": [
+   3517.8,
+   6454.7,
+   3606.8,
+   6536.7
+  ],
+  "alturas": [
+   101.1,
+   116.3
+  ]
+ },
+ {
+  "id": "tunel_estrada_leste",
+  "nome": "Túnel da estrada",
+  "pontos": 5820,
+  "caixa": [
+   4460.4,
+   987.7,
+   4573.4,
+   1112.7
+  ],
+  "alturas": [
+   66.2,
+   92
+  ]
+ },
+ {
+  "id": "tunel_ponte_ferrea",
+  "nome": "Túnel da Ponte Férrea",
+  "pontos": 1371,
+  "caixa": [
+   5821.5,
+   1706.8,
+   5882.5,
+   1726.8
+  ],
+  "alturas": [
+   91.5,
+   105
+  ]
+ },
+ {
+  "id": "tunel_norte",
+  "nome": "Túnel do norte",
+  "pontos": 1640,
+  "caixa": [
+   5321.5,
+   7160.3,
+   5371.5,
+   7212.3
+  ],
+  "alturas": [
+   72,
+   94.2
+  ]
+ },
+ {
+  "id": "tunel_ferroviario_agroprom",
+  "nome": "Túnel ferroviário do Agroprom",
+  "pontos": 4241,
+  "caixa": [
+   2694.2,
+   2592.8,
+   2802.2,
+   2674.8
+  ],
+  "alturas": [
+   68.2,
+   98
+  ]
+ },
+ {
+  "id": "tunel_ferroviario_cordao",
+  "nome": "Túnel ferroviário do Cordão",
+  "pontos": 12100,
+  "caixa": [
+   4046.3,
+   1438.9,
+   4238.3,
+   1576.9
+  ],
+  "alturas": [
+   66.5,
+   90.6
+  ]
+ },
+ {
+  "id": "tunel_ferroviario_lixao",
+  "nome": "Túnel ferroviário do Lixão",
+  "pontos": 3328,
+  "caixa": [
+   3394.4,
+   2681.6,
+   3502.4,
+   2761.6
+  ],
+  "alturas": [
+   67.7,
+   92.9
+  ]
+ },
+ {
+  "id": "tunel_leste",
+  "nome": "Túnel Leste do Cordão",
+  "pontos": 6741,
+  "caixa": [
+   3998.3,
+   1080.4,
+   4145.3,
+   1229.4
+  ],
+  "alturas": [
+   69.2,
+   92.6
+  ]
+ },
+ {
+  "id": "tunel_sul",
+  "nome": "Túnel Sul",
+  "pontos": 6206,
+  "caixa": [
+   5789.9,
+   788.2,
+   5841.9,
+   898.2
+  ],
+  "alturas": [
+   67.5,
+   85.6
+  ]
+ },
+ {
+  "id": "tunel_tuzla",
+  "nome": "Túnel Tuzla",
+  "pontos": 2469,
+  "caixa": [
+   1718.1,
+   1531.9,
+   1826.1,
+   1631.9
+  ],
+  "alturas": [
+   70.7,
+   107.5
+  ]
+ }
+]
